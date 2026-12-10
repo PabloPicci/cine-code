@@ -25,6 +25,10 @@ body{
     -webkit-text-fill-color: transparent;
 }
 
-.titulo-footer{
+.titulo-footer-1{
+     font-family: "Bebas Neue", sans-serif;
+}
+
+.titulo-footer-2{
      font-family: "Bebas Neue", sans-serif;
 }

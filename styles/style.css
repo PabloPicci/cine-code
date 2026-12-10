@@ -12,6 +12,10 @@ body{
     font-family: "Montserrat", sans-serif;
 }
 
+.navbar-items{
+    font-family: "Montserrat", sans-serif;
+}
+
 .navbar-logo{
     font-family: "Bebas Neue", sans-serif;
     font-size: 2.2rem;
@@ -19,4 +23,8 @@ body{
     background: var(--gradiente);
     background-clip: text;
     -webkit-text-fill-color: transparent;
+}
+
+.titulo-footer{
+     font-family: "Bebas Neue", sans-serif;
 }
